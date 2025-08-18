@@ -1,11 +1,57 @@
-/* 
+body{
+    background-color: rgb(78, 138, 138);
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.traffic-light {
+  width: 100px;
+  background: #e77edb;
+  padding: 20px;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 0 15px rgba(130, 55, 66, 0.6);
+}
 
-*/
+.light {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #ec23ad;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: inset 0 0 10px #572147;
+}
+
+.light.red { background: darkred; }
+.light.green { background: darkgreen; }
+.light.yellow { background: goldenrod; }
+.light.purple { background: indigo; }
+
+
+.light.active {
+  box-shadow: 0 0 25px 8px currentColor;
+  filter: brightness(1.6);
+}
+
+.buttons button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ea069e;
+  color: rgb(239, 191, 225);
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.buttons button:hover {
+  background: #70445c;
+}
